@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#11182d"><link rel="manifest" href="manifest.json"><link rel="apple-touch-icon" href="icon-512.png"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><title>MindGrid</title>
+<style>
+
+/* Design 3 — soft pastel home */
+.home3{background:#fffdfb;min-height:100vh}
+.home3-head{padding:23px 20px 24px;background:linear-gradient(145deg,#fff0eb 0%,#f4efff 58%,#edf8f1 100%);border-radius:0 0 30px 30px;color:#34324a}
+.home3-brand{display:flex;align-items:center;gap:11px}
+.home3-logo{width:43px;height:43px;border-radius:15px;background:#fff;display:grid;place-items:center;color:#9a80cf;font-size:23px;box-shadow:0 5px 15px #6e5b7c16}
+.home3-tag{font-size:9px;letter-spacing:1px;color:#8f879e;margin-top:2px}
+.home3-spark{margin-left:auto;color:#b89ed4;font-size:27px}
+.home3-greeting{font-size:27px;font-weight:850;letter-spacing:-.7px;margin-top:28px;color:#37334a}
+.home3-greeting span{font-size:22px}
+.home3-sub{font-size:13px;color:#898298;margin-top:5px}
+.home3-date{display:inline-block;margin-top:18px;padding:7px 11px;border-radius:20px;background:#ffffffb8;color:#8b789f;font-size:9px;font-weight:800;letter-spacing:1.1px}
+.home3-content{padding-top:18px}
+.home3-thought{background:linear-gradient(135deg,#f1eaff,#fceeea);border:1px solid #eee4f5;border-radius:23px;padding:17px 18px;color:#514866;min-height:150px;box-shadow:0 8px 22px #85719b0c}
+.home3-thought-top,.home3-thought-bottom{display:flex;justify-content:space-between;align-items:center}
+.home3-thought-top{font-size:10px;font-weight:850;letter-spacing:1.1px;color:#9a83b4}
+.home3-thought-top span:last-child{font-size:20px}
+.home3-thought p{font-size:18px;line-height:1.4;font-weight:750;margin:15px 0;color:#514866}
+.home3-thought-bottom{font-size:10px;color:#92879f;gap:8px}
+.home3-edit{border:0;border-radius:10px;padding:7px 10px;background:#fff;color:#806c9b;font-size:10px;font-weight:750}
+.home3-section{margin-top:23px}
+.home3-section h2,.home3-focus-head h2{font-size:17px;color:#403b51}
+.home3-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
+.home3-stat{border-radius:19px;padding:13px 11px;min-width:0;border:1px solid #ffffff}
+.home3-stat.lilac{background:#f1edff}.home3-stat.peach{background:#fff0e8}.home3-stat.mint{background:#eaf6ef}
+.home3-stat-icon{font-size:18px}.home3-stat strong{display:block;font-size:22px;color:#484258;margin:5px 0 1px}.home3-stat span{font-size:10px;color:#898397}
+.home3-focus-head{display:flex;align-items:center;justify-content:space-between;margin:23px 2px 10px}
+.home3-focus-head h2{margin:3px 0 0}.home3-kicker{font-size:9px;letter-spacing:1.1px;font-weight:850;color:#a294b2}
+.home3-deco{font-size:23px;color:#c4addb}
+.home3-panel{background:#fff;border:1px solid #f0edf2;border-radius:20px;padding:5px 15px;box-shadow:0 7px 22px #75647b0b}
+.home3-task{display:flex;align-items:center;gap:11px;padding:13px 0;border-bottom:1px solid #f1eef3}
+.home3-task:last-child{border:0}
+.home3-task-dot{width:25px;height:25px;border-radius:9px;background:#f2edff;color:#917bb3;display:grid;place-items:center;font-size:11px;font-weight:800;flex-shrink:0}
+.home3-chevron{font-size:22px;color:#c2b7ca}
+.home3-syllabus{padding:17px}
+.home3-syllabus strong{font-size:23px;color:#4b4658}
+.home3 .progress{background:#f1edf4}
+.home3 .progress i{background:linear-gradient(90deg,#c3afe8,#a8d5bc)}
+@media(max-width:360px){.home3-greeting{font-size:24px}.home3-stat{padding:11px 8px}}
+:root{--navy:#11182d;--navy2:#202b49;--purple:#8067f5;--lav:#eeeaff;--bg:#f5f6fb;--ink:#20243a;--muted:#7b8195;--green:#16a085;--white:#fff;--line:#e9eaf2}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}button,input,select,textarea{font:inherit}button{cursor:pointer}.app{max-width:760px;margin:auto;min-height:100dvh;padding-bottom:90px}.top{background:linear-gradient(135deg,#11182d,#292e58);color:white;padding:24px 20px 26px;border-radius:0 0 28px 28px}.topline{display:flex;align-items:center;gap:12px}.logo{width:46px;height:46px;border-radius:15px;background:linear-gradient(135deg,#a99aff,#6950df);display:grid;place-items:center;font-size:24px;box-shadow:0 8px 22px #0003}.brand{font-weight:800;font-size:21px;letter-spacing:.2px}.tag{color:#c8c7e8;font-size:11px;margin-top:1px}.greet{font-size:26px;font-weight:800;margin-top:25px}.sub{color:#c7c9dc;font-size:13px;margin-top:4px}.content{padding:18px}.card{background:white;border:1px solid var(--line);border-radius:23px;padding:18px;box-shadow:0 10px 28px #22213d0b;margin-bottom:15px}.thought{background:linear-gradient(135deg,#7660ed,#4c59b5);color:white;border:0;min-height:140px}.eyebrow{font-size:10px;font-weight:800;letter-spacing:1.2px;color:#e3deff}.thought p{font-size:19px;font-weight:700;line-height:1.35;margin:12px 0}.tiny{font-size:11px;color:#dedaff}.sectionhead{display:flex;align-items:center;justify-content:space-between;margin:4px 1px 12px}.sectionhead h2{font-size:17px;margin:0}.muted{color:var(--muted);font-size:12px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}.stat{background:#fff;border:1px solid var(--line);border-radius:17px;padding:13px 11px}.stat .ico{font-size:18px}.stat strong{display:block;font-size:22px;margin:6px 0 0}.stat span{font-size:10px;color:var(--muted)}.row{display:flex;align-items:center;gap:10px}.grow{flex:1;min-width:0}.item{padding:13px 0;border-bottom:1px solid var(--line)}.item:last-child{border:0}.itemtitle{font-weight:700;font-size:14px}.pill{display:inline-block;background:var(--lav);color:#6953d3;border-radius:30px;padding:5px 9px;font-size:10px;font-weight:700}.btn{border:0;border-radius:13px;padding:12px 15px;background:var(--purple);color:white;font-weight:700}.btn.secondary{background:var(--lav);color:#5d4ac3}.btn.ghost{background:#f1f2f7;color:#454a60}.btn.danger{background:#fff0f0;color:#bd4b4b}.full{width:100%}.nav{position:fixed;bottom:0;left:0;right:0;background:#ffffffed;backdrop-filter:blur(15px);border-top:1px solid var(--line);display:flex;justify-content:center;padding:8px 5px calc(8px + env(safe-area-inset-bottom));z-index:5}.navinner{width:min(760px,100%);display:grid;grid-template-columns:repeat(5,1fr)}.nav button{border:0;background:none;color:#9297a8;font-size:10px;padding:5px 1px}.nav button b{display:block;font-size:20px;margin-bottom:3px}.nav button.active{color:var(--purple);font-weight:800}.pagehead{background:var(--navy);color:white;padding:22px 20px}.pagehead h1{margin:0;font-size:24px}.pagehead p{margin:5px 0 0;color:#c7c9dc;font-size:12px}.field{width:100%;border:1px solid #dfe1ec;border-radius:13px;padding:12px;background:white;outline:none;margin:6px 0 10px}.field:focus{border-color:var(--purple);box-shadow:0 0 0 3px #8067f522}.subject,.task,.goal{background:white;border:1px solid var(--line);border-radius:19px;padding:16px;margin-bottom:11px;box-shadow:0 6px 18px #22213d08}.subject{display:flex;align-items:center;gap:12px}.subject .arrow{color:var(--purple);font-size:20px}.actions{display:flex;gap:7px;flex-wrap:wrap;margin-top:11px}.smallbtn{border:0;border-radius:10px;padding:7px 10px;font-size:11px;font-weight:700;background:#f0efff;color:#6552c7}.smallbtn.selected{background:#d9f5eb;color:#13795f}.smallbtn.fail{background:#fff0f0;color:#b64a4a}.progress{height:8px;border-radius:10px;background:#eeeaff;overflow:hidden}.progress i{display:block;height:100%;background:linear-gradient(90deg,#8e7bff,#4dba9b);border-radius:10px}.empty{text-align:center;padding:30px 12px;color:var(--muted);font-size:13px}.profileicon{width:82px;height:82px;border-radius:50%;background:var(--lav);display:grid;place-items:center;font-size:38px;margin:10px auto}.modalback{position:fixed;inset:0;background:#0c1026a8;display:none;align-items:flex-end;justify-content:center;z-index:10;padding:12px}.modalback.show{display:flex}.modal{background:white;border-radius:24px 24px 18px 18px;padding:20px;width:min(560px,100%);max-height:85dvh;overflow:auto}.modal h3{margin:0 0 12px}.modalfoot{display:flex;gap:8px;margin-top:10px}.modalfoot button{flex:1}@media(min-width:650px){.content{padding:24px}.top{padding:28px 26px}.modalback{align-items:center}}
+</style></head>
+<body><div class="app" id="app"></div><div class="nav"><div class="navinner" id="nav"></div></div>
+<div class="modalback" id="modalback"><div class="modal" id="modal"></div></div>
+<script>
+const KEY='mindgrid_data_v1';
+const initial={name:'Pawan',subjects:[{name:'Maths',chapters:['Polynomials'],status:{}},{name:'Physics',chapters:[],status:{}},{name:'Chemistry',chapters:[],status:{}},{name:'Hindi',chapters:[],status:{}},{name:'English',chapters:[],status:{}},{name:'History',chapters:[],status:{}},{name:'Geography',chapters:[],status:{}},{name:'G.K.',chapters:[],status:{}}],tasks:[{title:'Task 1',detail:'Aaj 1 page writing likhna hai',status:'Pending'}],goals:[{title:'Complete today’s study plan',period:'Daily',done:false},{title:'Revise 3 chapters',period:'Weekly',done:false},{title:'Finish syllabus milestones',period:'Monthly',done:false}],thought:0,customThoughts:['Small steps every day create remarkable results.','Focus on progress, not perfection.','Your future is built by what you do today.','Consistency turns goals into achievements.','Make today count.'],bio:'Building better habits, one day at a time.',theme:'violet'};
+let data;try{data={...initial,...JSON.parse(localStorage.getItem(KEY)||'{}')}}catch(e){data=structuredClone(initial)}
+let page='Home',selectedSubject=null,search='';
+const defaultThoughts=['Small steps every day create remarkable results.','Focus on progress, not perfection.','Your future is built by what you do today.','Consistency turns goals into achievements.','Make today count.'];
+const palettes={violet:['#11182d','#8067f5','#eeeaff','#f5f6fb'],ocean:['#102b3f','#1596a6','#e3f6f8','#f2f8fa'],forest:['#17352d','#25866b','#e2f4eb','#f3f8f4'],sunset:['#38233c','#c56b8d','#fae8ef','#fbf5f7']};
+function applyTheme(){let t=palettes[data.theme]||palettes.violet;document.documentElement.style.setProperty('--navy',t[0]);document.documentElement.style.setProperty('--purple',t[1]);document.documentElement.style.setProperty('--lav',t[2]);document.documentElement.style.setProperty('--bg',t[3]);}
+const save=()=>{localStorage.setItem(KEY,JSON.stringify(data));};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function nav(){document.getElementById('nav').innerHTML=['Home','Syllabus','Tasks','Goals','Profile'].map((p,i)=>`<button class="${page===p?'active':''}" onclick="go('${p}')"><b>${['⌂','▤','☑','◎','◉'][i]}</b>${p}</button>`).join('')}
+function head(title,sub){return `<div class="pagehead"><h1>${title}</h1><p>${sub}</p></div>`}
+function card(title,body,extra=''){return `<section class="card"><div class="sectionhead"><h2>${title}</h2>${extra}</div>${body}</section>`}
+function home(){
+let pending=data.tasks.filter(t=>t.status!=='Completed');
+let done=data.goals.filter(g=>g.done).length;
+let thoughtList=data.customThoughts?.length?data.customThoughts:defaultThoughts;
+let chapters=data.subjects.reduce((n,x)=>n+x.chapters.length,0);
+return `<div class="home3">
+  <div class="home3-head">
+    <div class="home3-brand"><div class="home3-logo">✦</div><div><div class="brand">MindGrid</div><div class="home3-tag">YOUR PERSONAL GROWTH SPACE</div></div><div class="home3-spark">✧</div></div>
+    <div class="home3-greeting">Hello, ${esc(data.name)} <span>🌼</span></div>
+    <div class="home3-sub">A fresh day to learn something new.</div>
+    <div class="home3-date">TODAY’S DASHBOARD</div>
+  </div>
+  <div class="content home3-content">
+    <section class="home3-thought" onclick="nextThought()">
+      <div class="home3-thought-top"><span>✦ DAILY THOUGHT</span><span>✧</span></div>
+      <p>“${esc(thoughtList[data.thought%thoughtList.length])}”</p>
+      <div class="home3-thought-bottom"><span>Keep growing, one step at a time</span><button class="home3-edit" onclick="event.stopPropagation();editThought()">✎ Edit</button></div>
+    </section>
+    <div class="sectionhead home3-section"><h2>Your progress</h2><span class="muted">Little steps matter</span></div>
+    <div class="home3-stats">
+      <div class="home3-stat lilac"><div class="home3-stat-icon">📚</div><strong>${data.subjects.length}</strong><span>Subjects</span></div>
+      <div class="home3-stat peach"><div class="home3-stat-icon">☑️</div><strong>${pending.length}</strong><span>Tasks left</span></div>
+      <div class="home3-stat mint"><div class="home3-stat-icon">🎯</div><strong>${done}/${data.goals.length}</strong><span>Goals done</span></div>
+    </div>
+    <div class="home3-focus-head"><div><div class="home3-kicker">STAY ON TRACK</div><h2>Today’s focus</h2></div><span class="home3-deco">✿</span></div>
+    <section class="home3-panel">${pending.length?pending.slice(0,3).map((t,i)=>`<div class="home3-task"><span class="home3-task-dot">${i+1}</span><div class="grow"><div class="itemtitle">${esc(t.title)}</div><div class="muted">${esc(t.detail)}</div></div><span class="home3-chevron">›</span></div>`).join(''):'<div class="empty">Everything is completed. Great work! 🎉</div>'}</section>
+    <div class="home3-focus-head"><div><div class="home3-kicker">YOUR LEARNING MAP</div><h2>Syllabus snapshot</h2></div><span class="home3-deco">✧</span></div>
+    <section class="home3-panel home3-syllabus"><div class="row" style="justify-content:space-between"><div><strong>${chapters}</strong><div class="muted">Chapters added</div></div><span class="pill">${data.subjects.length} subjects</span></div><div class="progress" style="margin-top:14px"><i style="width:${Math.min(100,chapters/(data.subjects.length*5||1)*100)}%"></i></div></section>
+  </div>
+</div>`;
+}
+function syllabus(){if(selectedSubject!==null){let s=data.subjects[selectedSubject];if(!s){selectedSubject=null;return syllabus()}return `${head(s.name,'Manage your chapters and progress')}<div class="content"><button class="btn ghost" onclick="selectedSubject=null;render()">← All subjects</button><div style="height:12px"></div>${s.chapters.length?s.chapters.map((c,i)=>`<div class="task"><div class="itemtitle">Chapter ${i+1}: ${esc(c)}</div><div class="muted" style="margin-top:7px">Status: ${s.status[c]||'Pending'}</div><div class="actions">${s.status[c]==='Completed'||s.status[c]==='Failed'?`<span class="pill" style="${s.status[c]==='Failed'?'background:#fff0f0;color:#b64a4a':'background:#def6ec;color:#13795f'}">✓ ${s.status[c]}</span>`:['Pending','Completed','Failed'].map(st=>`<button class="smallbtn ${st==='Failed'?'fail':''}" onclick="setChapterStatus(${selectedSubject},${i},'${st}')">${st}</button>`).join('')}<button class="smallbtn fail" onclick="deleteChapter(${selectedSubject},${i})">Delete</button></div></div>`).join(''):'<div class="empty">No chapters yet. Add your first chapter.</div>'}<button class="btn full" onclick="chapterDialog()">＋ Add chapter</button></div>`}
+return `${head('Syllabus','Build your learning roadmap')}<div class="content"><input class="field" placeholder="⌕  Search subjects" value="${esc(search)}" oninput="search=this.value;render()">${data.subjects.map((s,i)=>({s,i})).filter(x=>x.s.name.toLowerCase().includes(search.toLowerCase())).map(({s,i})=>`<div class="subject" onclick="selectedSubject=${i};render()"><div class="logo" style="width:42px;height:42px;font-size:17px">📘</div><div class="grow"><div class="itemtitle">${esc(s.name)}</div><div class="muted">${s.chapters.length} chapters</div></div><button class="smallbtn fail" onclick="event.stopPropagation();deleteSubject(${i})">Delete</button><span class="arrow">›</span></div>`).join('')}<button class="btn full" onclick="subjectDialog()">＋ Add subject</button></div>`}
+function tasks(){return `${head('Daily tasks','One step at a time')}<div class="content">${data.tasks.length?data.tasks.map((t,i)=>`<div class="task"><div class="row"><div class="grow"><div class="itemtitle">${esc(t.title)}</div><div class="muted" style="margin-top:4px">${esc(t.detail)}</div></div><button class="smallbtn fail" onclick="removeTask(${i})">✕</button></div><div class="actions">${t.status==='Completed'||t.status==='Failed'?`<span class="pill" style="${t.status==='Failed'?'background:#fff0f0;color:#b64a4a':'background:#def6ec;color:#13795f'}">✓ ${t.status}</span>`:['Pending','Completed','Failed'].map(st=>`<button class="smallbtn ${st==='Failed'?'fail':''}" onclick="taskStatus(${i},'${st}')">${st}</button>`).join('')}</div></div>`).join(''):'<div class="empty">No tasks yet. Add your first task.</div>'}<button class="btn full" onclick="taskDialog()">＋ Add task</button></div>`}
+function goals(){let n=data.goals.filter(g=>g.done).length,p=data.goals.length?Math.round(n/data.goals.length*100):0;return `${head('Your goals','Turn intentions into achievements')}<div class="content">${card('Overall progress',`<div style="font-size:27px;font-weight:800">${n} / ${data.goals.length} completed</div><div class="progress" style="margin-top:12px"><i style="width:${p}%"></i></div><div class="muted" style="margin-top:6px">${p}% progress</div>`)}<div class="sectionhead"><h2>Your targets</h2></div>${data.goals.length?data.goals.map((g,i)=>`<div class="goal"><div class="row"><input type="checkbox" ${g.done?'checked':''} onchange="goalToggle(${i})" style="width:20px;height:20px;accent-color:#8067f5"><div class="grow"><div class="itemtitle" style="${g.done?'text-decoration:line-through;color:#888':''}">${esc(g.title)}</div><span class="pill">${esc(g.period)}</span></div><button class="smallbtn fail" onclick="removeGoal(${i})">✕</button></div></div>`).join(''):'<div class="empty">No goals yet. Add your first goal.</div>'}<button class="btn full" onclick="goalDialog()">＋ Add goal</button></div>`}
+function profile(){return `${head('Profile & settings','Personalise your MindGrid experience')}<div class="content"><div class="card" style="text-align:center;padding:25px"><div class="profileicon">👤</div><h2 style="margin:8px 0 2px">${esc(data.name)}</h2><div class="muted">${esc(data.bio||'MindGrid member')}</div><button class="btn secondary" style="margin-top:13px" onclick="personalDialog()">Edit personal details</button></div>${card('Personal details',`<div class="item"><div class="muted">Name</div><b>${esc(data.name)}</b></div><div class="item"><div class="muted">About me</div><b>${esc(data.bio||'Not added yet')}</b></div>`)}${card('Appearance & theme',`<div class="muted" style="margin-bottom:10px">Choose your preferred colour style</div><div class="actions">${[['violet','Violet'],['ocean','Ocean'],['forest','Forest'],['sunset','Sunset']].map(([k,n])=>`<button class="smallbtn ${data.theme===k?'selected':''}" onclick="setTheme('${k}')">${n}</button>`).join('')}</div>`)}${card('Thought settings',`<div class="muted">Your Home screen thought can be edited whenever you like.</div><button class="btn secondary" style="margin-top:10px" onclick="editThought()">✎ Edit current thought</button>`)}${card('App settings',`<div class="item"><div class="itemtitle">Offline storage</div><div class="muted">Your information is saved in this browser on this phone.</div></div><div class="item"><div class="itemtitle">App version</div><div class="muted">MindGrid 1.1 · Personal edition</div></div><button class="btn ghost full" style="margin-top:10px" onclick="exportBackup()">Download data backup</button>`)}<button class="btn danger full" onclick="if(confirm('Reset all MindGrid data? This cannot be undone.')){localStorage.removeItem(KEY);location.reload()}">Reset all app data</button></div>`}
+function personalDialog(){modal('Personal details','<label class="muted">Your name</label><input class="field" id="newname" value="'+esc(data.name)+'" placeholder="Your name"><label class="muted">About you</label><textarea class="field" id="newbio" rows="3" placeholder="A short personal note">'+esc(data.bio||'')+'</textarea>',()=>{let n=val('newname');if(n){data.name=n;data.bio=val('newbio');save();closeModal();render()}})}
+function setTheme(k){data.theme=k;save();applyTheme();render()}
+function exportBackup(){let blob=new Blob([JSON.stringify(data,null,2)],{type:'application/json'});let a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='MindGrid-backup.json';a.click();URL.revokeObjectURL(a.href)}
+function render(){document.getElementById('app').innerHTML=page==='Home'?home():page==='Syllabus'?syllabus():page==='Tasks'?tasks():page==='Goals'?goals():profile();nav()}
+function go(p){page=p;selectedSubject=null;search='';render();window.scrollTo(0,0)}
+function nextThought(){let list=data.customThoughts?.length?data.customThoughts:defaultThoughts;data.thought=(data.thought+1)%list.length;save();render()}
+function editThought(){let list=data.customThoughts?.length?data.customThoughts:defaultThoughts;let current=list[data.thought%list.length]||'';modal('Edit today’s thought','<textarea class="field" id="thoughttext" rows="4">'+esc(current)+'</textarea><div class="muted">This edits the thought shown on your Home screen.</div>',()=>{let v=val('thoughttext');if(v){data.customThoughts=data.customThoughts?.length?data.customThoughts:[...defaultThoughts];data.customThoughts[data.thought%data.customThoughts.length]=v;save();closeModal();render()}})}
+function modal(title,fields,submit){let m=document.getElementById('modal');m.innerHTML=`<h3>${title}</h3>${fields}<div class="modalfoot"><button class="btn ghost" onclick="closeModal()">Cancel</button><button class="btn" id="modalok">Save</button></div>`;document.getElementById('modalback').classList.add('show');document.getElementById('modalok').onclick=()=>submit()}
+function closeModal(){document.getElementById('modalback').classList.remove('show')}
+function val(id){return document.getElementById(id).value.trim()}
+function subjectDialog(){modal('Add a subject','<input class="field" id="subjectname" placeholder="Subject name" maxlength="45">',()=>{let v=val('subjectname');if(v){if(data.subjects.some(s=>s.name.toLowerCase()===v.toLowerCase()))return alert('Subject already exists');data.subjects.push({name:v,chapters:[],status:{}});save();closeModal();render()}})}
+function deleteSubject(i){let n=data.subjects[i].name;if(confirm('Delete subject '+n+' and its chapters?')){data.subjects.splice(i,1);save();render()}}
+function chapterDialog(){modal('Add a chapter','<input class="field" id="chaptername" placeholder="Chapter name" maxlength="70">',()=>{let v=val('chaptername');if(v){data.subjects[selectedSubject].chapters.push(v);save();closeModal();render()}})}
+function setChapterStatus(si,ci,st){let s=data.subjects[si],c=s.chapters[ci];s.status[c]=st;save();render()}
+function deleteChapter(si,ci){if(confirm('Delete this chapter?')){let s=data.subjects[si],c=s.chapters[ci];s.chapters.splice(ci,1);delete s.status[c];save();render()}}
+function taskDialog(){modal('Add a task','<input class="field" id="tasktitle" placeholder="Task title"><textarea class="field" id="taskdetail" placeholder="Task details" rows="3"></textarea>',()=>{let t=val('tasktitle'),d=val('taskdetail');if(t){data.tasks.push({title:t,detail:d,status:'Pending'});save();closeModal();render()}})}
+function taskStatus(i,s){data.tasks[i].status=s;save();render()}
+function removeTask(i){if(confirm('Delete this task?')){data.tasks.splice(i,1);save();render()}}
+function goalDialog(){modal('Create a goal','<input class="field" id="goaltitle" placeholder="What do you want to achieve?"><select class="field" id="goalperiod"><option>Daily</option><option>Weekly</option><option>Monthly</option></select>',()=>{let t=val('goaltitle');if(t){data.goals.push({title:t,period:val('goalperiod'),done:false});save();closeModal();render()}})}
+function goalToggle(i){data.goals[i].done=!data.goals[i].done;save();render()}
+function removeGoal(i){if(confirm('Delete this goal?')){data.goals.splice(i,1);save();render()}}
+function nameDialog(){modal('Edit your name','<input class="field" id="newname" placeholder="Your name" value="'+esc(data.name)+'">',()=>{let n=val('newname');if(n){data.name=n;save();closeModal();render()}})}
+applyTheme();render();
+</script>
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('./sw.js').catch(() => {});
+  });
+}
+</script>
+</body></html>
