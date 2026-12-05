@@ -1,0 +1,20 @@
+
+{
+  "name": "MindGrid",
+  "short_name": "MindGrid",
+  "description": "Your personal learning and growth space.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#11182d",
+  "background_color": "#fffdfb",
+  "icons": [
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
